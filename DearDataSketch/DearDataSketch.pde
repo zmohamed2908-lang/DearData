@@ -1,3 +1,10 @@
+// Dear Data Project - Checking the time
+// Clock image Refrence 
+// source : unsplash 
+// https://unsplash.com/photos/round-wall-clock-with-cracked-face-wOG9fKsjG84
+// Genarative design refrence 
+// source : http://www.generative-gestaltung.de/2/sketches/?02_M/M_1_5_02
+// Not done yet with the genarative design background but this where i got the idea from.
 PImage clock;
 void setup() {
     size(600,600);
